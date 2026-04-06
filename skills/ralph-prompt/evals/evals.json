@@ -1,0 +1,20 @@
+{
+  "skill_name": "ralph-prompt",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Docker 컨테이너 관리하는 CLI 도구 만들고 싶어. ralph로 돌릴거야",
+      "expected_output": "CLI tool type, Quick/Standard intensity, Docker-specific prompt with container CRUD commands, completion criteria, and ralph.sh command"
+    },
+    {
+      "id": 2,
+      "prompt": "해커톤에서 실시간 채팅앱 하나 풀빌드 하려고 하는데 ralph prompt 만들어줘",
+      "expected_output": "Hackathon full build, Phase mode, WebSocket chat app prompt with 50-80 iterations, full architecture, 3 phases"
+    },
+    {
+      "id": 3,
+      "prompt": "기존 Express 앱의 라우터를 전부 controller pattern으로 리팩토링해야해. 자율로 돌리고 싶어",
+      "expected_output": "Refactoring type, before/after transformations, constraint that existing tests must pass, Standard intensity"
+    }
+  ]
+}

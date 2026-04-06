@@ -1,0 +1,24 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Edit|Write",
+        "command": "echo 'Editing file — remember: atomic changes only'",
+        "description": "Remind atomic changes on every edit"
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "Bash",
+        "command": "if echo \"$TOOL_INPUT\" | grep -q 'npm test\\|npx tsc'; then echo 'Test/type-check ran'; fi",
+        "description": "Track test runs"
+      }
+    ],
+    "Stop": [
+      {
+        "command": "echo '--- Session ended. Check .ralph/ralph.log for details ---'",
+        "description": "Session end reminder"
+      }
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.ralph/
+*.log
+.env
+.env.local
