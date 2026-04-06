@@ -3,21 +3,34 @@
     "PreToolUse": [
       {
         "matcher": "Edit|Write",
-        "command": "echo 'Editing file — remember: atomic changes only'",
-        "description": "Remind atomic changes on every edit"
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo 'Editing file — remember: atomic changes only'"
+          }
+        ]
       }
     ],
     "PostToolUse": [
       {
         "matcher": "Bash",
-        "command": "if echo \"$TOOL_INPUT\" | grep -q 'npm test\\|npx tsc'; then echo 'Test/type-check ran'; fi",
-        "description": "Track test runs"
+        "hooks": [
+          {
+            "type": "command",
+            "command": "if echo \"$TOOL_INPUT\" | grep -q 'npm test\\|npx tsc'; then echo 'Test/type-check ran'; fi"
+          }
+        ]
       }
     ],
     "Stop": [
       {
-        "command": "echo '--- Session ended. Check .ralph/ralph.log for details ---'",
-        "description": "Session end reminder"
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo '--- Session ended. Check .ralph/ralph.log for details ---'"
+          }
+        ]
       }
     ]
   }
